@@ -40,6 +40,15 @@ video {
   padding: clamp(1rem, 4vw, 3rem);
 }
 
+.site-header,
+.posts,
+.page,
+.site-footer {
+  width: 100%;
+  max-width: 56rem;
+  margin-inline: auto;
+}
+
 .site-header {
   border-bottom: 6px solid var(--ink);
   padding-bottom: 2rem;
