@@ -2,10 +2,6 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Making Code Changes
-
-After you're done with any changes, always rebase, merge and push to main and don't create a PR unless I say otherwise.
-
 ## Commands
 
 ```bash
